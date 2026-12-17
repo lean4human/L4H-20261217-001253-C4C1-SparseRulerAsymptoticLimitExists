@@ -9,5 +9,33 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261217-001253-C4C1-SparseRulerAsymptoticLimitExists",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "written-result",
+      "state": "preparing",
+      "target_digest": "90f6c8cd7a36c04e68b2faacf2689a1806513ec847769ff308bb443f92cd35b1",
+      "source": {
+        "revision": "9ec5cb00f821b4625e6278affca5be5dfb316792",
+        "path": "README.md",
+        "sha256": "485984cb31a1c82789027ddf4935c41e795f92a24cdd166d60a789375c5a36f3",
+        "authors": [
+          "László Rédei"
+        ],
+        "locator": "Erdős and Gál (1948), Proceedings p. 1155, the first of Rédei’s two questions on restricted difference bases. Leech (1956) proves convergence of the squared normalized minimum.",
+        "prior_credit": "László Rédei posed the question. P. Erdős and I. S. Gál gave the first argument in 1948. John Leech supplied the corrected existence proof in 1956."
+      },
+      "reading": {
+        "en": {
+          "statement": "Prove that the sequence $\\frac{F(N)}{\\sqrt{N}}$ converges to a real limit as $N\\to\\infty$.",
+          "title": "Existence of the asymptotic limit for sparse rulers",
+          "value": "A formal convergence result fixes the asymptotic quantity in Erdős Problem 170 and can support later work on its value."
+        },
+        "zh": {
+          "statement": "证明数列 $\\frac{F(N)}{\\sqrt{N}}$ 在 $N\\to\\infty$ 时收敛到某个实数。",
+          "title": "稀疏尺渐近极限的存在性",
+          "value": "形式化证明收敛性可为 Erdős 问题第 170 题所求的渐近常数建立定义，并为后续求值提供基础。"
+        }
+      }
+    }
+  }
 }
